@@ -1,0 +1,64 @@
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.pyo
+.ipynb_checkpoints/
+
+# Local data and medical images
+data/
+*.dcm
+*.dicom
+
+# Model weights
+*.pth
+*.pt
+*.ckpt
+
+# Local and intermediate results
+results/
+logs/
+.agents/
+experiments/
+notebooks/
+reports/
+
+# Temporary and editor files
+*.log
+.DS_Store
+.vscode/
+*.backup
+.env
+.env.*
+
+# Public results: deny by default
+results_public/*
+!results_public/figures/
+results_public/figures/*
+!results_public/figures/*.png
+
+# Explicitly reviewed aggregate outputs
+!results_public/blur_holdout_summary.csv
+!results_public/bootstrap_confidence_intervals.csv
+!results_public/latency_benchmark.csv
+!results_public/matched_coverage_ablation.csv
+!results_public/matched_coverage_comparison.csv
+!results_public/missing_modality_report_summary.csv
+!results_public/missing_modality_summary.csv
+!results_public/multimetric_summary.csv
+!results_public/noise_contrast_summary.csv
+!results_public/quality_params.json
+
+# Local backups and internal audit notes
+*.before_optional_inputs
+audit_notes.md
+
+# Local backups
+backups/
+
+# Row-level medical records and audit data - never publish
+results_public/report_level_quality_agreement.csv
+results_public/view_audit.csv
+results_public/view_caption_audit.csv
+results_public/view_report_audit.csv

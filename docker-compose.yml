@@ -1,0 +1,18 @@
+services:
+  medverify:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: medverify
+    ports:
+      - "8501:8501"
+    volumes:
+      - medverify_model_cache:/root/.torchxrayvision
+    environment:
+      - STREAMLIT_SERVER_FILE_WATCHER_TYPE=none
+    restart: unless-stopped
+    init: true
+    shm_size: "1gb"
+
+volumes:
+  medverify_model_cache:

@@ -1,0 +1,33 @@
+scenario,threshold,evidence_status,reports_with_status,total_reports,mean_findings_per_report,mean_percentage_per_report
+Both Missing,Q10,Both Modalities Available,0,10,0.0,0.0
+Both Missing,Q10,Image Only,0,10,0.0,0.0
+Both Missing,Q10,Text Only,0,10,0.0,0.0
+Both Missing,Q10,Abstain - Insufficient Evidence,10,10,8.0,100.0
+Both Missing,Q25,Both Modalities Available,0,10,0.0,0.0
+Both Missing,Q25,Image Only,0,10,0.0,0.0
+Both Missing,Q25,Text Only,0,10,0.0,0.0
+Both Missing,Q25,Abstain - Insufficient Evidence,10,10,8.0,100.0
+Complete,Q10,Both Modalities Available,9,10,2.0,25.0
+Complete,Q10,Image Only,10,10,6.0,75.0
+Complete,Q10,Text Only,0,10,0.0,0.0
+Complete,Q10,Abstain - Insufficient Evidence,0,10,0.0,0.0
+Complete,Q25,Both Modalities Available,8,10,1.8,22.5
+Complete,Q25,Image Only,8,10,4.6,57.5
+Complete,Q25,Text Only,1,10,0.2,2.5
+Complete,Q25,Abstain - Insufficient Evidence,2,10,1.4,17.5
+Missing Image,Q10,Both Modalities Available,0,10,0.0,0.0
+Missing Image,Q10,Image Only,0,10,0.0,0.0
+Missing Image,Q10,Text Only,9,10,2.0,25.0
+Missing Image,Q10,Abstain - Insufficient Evidence,10,10,6.0,75.0
+Missing Image,Q25,Both Modalities Available,0,10,0.0,0.0
+Missing Image,Q25,Image Only,0,10,0.0,0.0
+Missing Image,Q25,Text Only,9,10,2.0,25.0
+Missing Image,Q25,Abstain - Insufficient Evidence,10,10,6.0,75.0
+Missing Text,Q10,Both Modalities Available,0,10,0.0,0.0
+Missing Text,Q10,Image Only,10,10,8.0,100.0
+Missing Text,Q10,Text Only,0,10,0.0,0.0
+Missing Text,Q10,Abstain - Insufficient Evidence,0,10,0.0,0.0
+Missing Text,Q25,Both Modalities Available,0,10,0.0,0.0
+Missing Text,Q25,Image Only,8,10,6.4,80.0
+Missing Text,Q25,Text Only,0,10,0.0,0.0
+Missing Text,Q25,Abstain - Insufficient Evidence,2,10,1.6,20.0

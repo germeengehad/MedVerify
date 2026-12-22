@@ -1,0 +1,25 @@
+{
+    "source_split": "train",
+    "calculation_unit": "unique_report",
+    "training_reports": 30,
+    "raw_sharpness": {
+        "min": 16.445188321031136,
+        "max": 220.79944153888917,
+        "q10_gating_threshold": 24.38316915479034,
+        "q25_gating_threshold": 32.97145337930259
+    },
+    "log1p_sharpness": {
+        "transformation": "log1p(sharpness)",
+        "normalization_p10": 3.2334286151277016,
+        "normalization_p90": 4.246023383993479,
+        "clipping_range": [
+            0.0,
+            1.0
+        ]
+    },
+    "row_balance": {
+        "min_rows_per_report": 8,
+        "max_rows_per_report": 8,
+        "balanced": true
+    }
+}

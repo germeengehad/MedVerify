@@ -1,0 +1,11 @@
+numpy==2.5.5
+pandas==3.1.2
+Pillow==13.0.0
+matplotlib==3.11.2
+scikit-learn==1.10.0
+opencv-python==5.1.0.95
+lxml==6.2.1
+torchxrayvision==1.5.7
+tqdm==4.70.1
+requests==2.34.2
+streamlit==1.68.0
