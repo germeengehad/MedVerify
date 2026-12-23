@@ -147,6 +147,15 @@ Install PyTorch according to your system and the official PyTorch installation i
 
 The full frontal inference run recorded for this project was executed on **CPU** because CUDA was not available at runtime. The installed PyTorch build included CUDA 13.2 support, but `torch.cuda.is_available()` returned `False`. CPU inference is therefore the environment actually used for the reported full run. Execution time will vary by hardware.
 
+## Live Demo
+
+**Public application:** https://medverify-demo.streamlit.app/
+
+The hosted application is provided through Streamlit Community Cloud.
+It is intended for academic demonstration and research evaluation only.
+It is not a clinical diagnostic service. Use synthetic or appropriately
+de-identified inputs only; do not upload patient-identifiable information.
+
 ## 5. Running the Demo
 
 From the project root:

@@ -317,3 +317,12 @@ Make the full-frontal report-level image/text agreement analysis reproducible fr
 
 ### Interpretation and limitations
 These values represent agreement between DenseNet-derived binary image labels and labels extracted automatically from the corresponding radiology reports. The report-derived labels are not independent expert annotations or an external clinical reference standard. Therefore, agreement must not be interpreted as diagnostic accuracy or clinical validity. DenseNet scores are uncalibrated model scores, and the 0.5 threshold is an operational decision threshold rather than a calibrated probability cutoff.
+
+## Live Demo
+
+**Public application:** https://medverify-demo.streamlit.app/
+
+The hosted application is provided through Streamlit Community Cloud.
+It is intended for academic demonstration and research evaluation only.
+It is not a clinical diagnostic service. Use synthetic or appropriately
+de-identified inputs only; do not upload patient-identifiable information.

@@ -143,3 +143,12 @@ Its outputs are research signals, not medical conclusions. Independent
 clinical validation, calibrated confidence estimation, robust clinical
 NLP, privacy review, and external validation are required before any
 clinical use.
+
+## Live Demo
+
+**Public application:** https://medverify-demo.streamlit.app/
+
+The hosted application is provided through Streamlit Community Cloud.
+It is intended for academic demonstration and research evaluation only.
+It is not a clinical diagnostic service. Use synthetic or appropriately
+de-identified inputs only; do not upload patient-identifiable information.

@@ -275,3 +275,12 @@ results/splits/
 The random seed used for the initial 50-report sample is 42.
 
 The original dataset must be downloaded separately; it is not assumed to be included in the public repository.
+
+## Live Demo
+
+**Public application:** https://medverify-demo.streamlit.app/
+
+The hosted application is provided through Streamlit Community Cloud.
+It is intended for academic demonstration and research evaluation only.
+It is not a clinical diagnostic service. Use synthetic or appropriately
+de-identified inputs only; do not upload patient-identifiable information.

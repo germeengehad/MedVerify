@@ -132,3 +132,12 @@ calibration, fairness, or safety for real-world medical use.
 
 MedVerify should therefore remain an academic research prototype
 with human oversight and explicit limitations.
+
+## Live Demo
+
+**Public application:** https://medverify-demo.streamlit.app/
+
+The hosted application is provided through Streamlit Community Cloud.
+It is intended for academic demonstration and research evaluation only.
+It is not a clinical diagnostic service. Use synthetic or appropriately
+de-identified inputs only; do not upload patient-identifiable information.

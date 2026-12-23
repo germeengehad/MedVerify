@@ -375,3 +375,12 @@ The prototype reports an evidence-availability state for each finding.
 A potential-disagreement indicator represents a discrepancy between image-model-derived and report-derived evidence. It is not a confirmed clinical error and must not be used as a diagnosis.
 
 All outputs are experimental and require human review.
+
+## Live Demo
+
+**Public application:** https://medverify-demo.streamlit.app/
+
+The hosted application is provided through Streamlit Community Cloud.
+It is intended for academic demonstration and research evaluation only.
+It is not a clinical diagnostic service. Use synthetic or appropriately
+de-identified inputs only; do not upload patient-identifiable information.
