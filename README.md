@@ -133,7 +133,7 @@ See `docs/dataset_documentation.md` for dataset and view-selection details.
 
 Clone the repository:
 
-    git clone <YOUR_GITHUB_REPOSITORY_URL>
+    git clone https://github.com/germeengehad/MedVerify
     cd MedVerify
 
 Create and activate a virtual environment:
